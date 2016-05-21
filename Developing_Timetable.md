@@ -1,5 +1,6 @@
 #建造时间表
-[文件地址](https://github.com/Lyt99/Girls_Frontline_Tools/blob/master/Data/gun_data.xlsx)
+[文件地址](https://github.com/Lyt99/Girls_Frontline_Tools/blob/master/Data/gun_data.xlsx)  
+横向阅读，按照建造时间排序
 
 |枪名|建造时间|枪名|建造时间|
 |----|-----:|----|------:|
