@@ -4,3 +4,4 @@
   
 #目录
 [建造时间表](Developing_Timetable)
+[战役S级评价标准](Mission_Info)
