@@ -1,5 +1,5 @@
 #建造时间表
-[下载.xls文件](https://github.com/Lyt99/Girls_Frontline_Tools/blob/master/Data/gun_data.xlsx)  
+[下载.xls文件](https://github.com/Lyt99/Girls_Frontline_Tools/blob/master/Data/gun_data.xlsx?raw=true)  
 横向阅读，按照建造时间排序
 
 |枪名|建造时间|稀有度|枪名|建造时间|稀有度|
