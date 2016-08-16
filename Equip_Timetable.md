@@ -2,7 +2,7 @@
 [下载.xlsx文件](https://github.com/Lyt99/Girls_Frontline_Tools/blob/master/Data/equip_timetable.xlsx?raw=true)  
 横向阅读，按照建造时间排序
 
-|装备名|建造时间|稀有度|装备名|建造时间|稀有度|
+|装备名|建造时间|稀有|装备名|建造时间|稀有|
 |----|-----:|------:|----|-----:|------:|
 |BM 3-12X40|00时05分00秒|2|EOT 506|00时08分00秒|2|
 |PEQ-2|00时09分00秒|2|AMP COMPM2|00时10分00秒|2|
